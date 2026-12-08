@@ -1,6 +1,6 @@
 # Trstenko
 
-Trstenko is a voice assistant that sits on your desk: a 10 cm cube with a small screen for a
+Trstenko is a voice assistant that sits on your desk: an 11 cm cube with a small screen for a
 face, a microphone, a speaker and a switch that physically cuts the microphone's power. Say
 "Trstenko", ask something, and it answers out loud. It sets reminders and timers, remembers what
 you tell it to, and changes its own volume. It speaks English and Slovenian.

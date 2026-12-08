@@ -5,7 +5,7 @@ actually reach rather than buried in a spec sheet:
 
 - **GPSR** (EU 2023/988, since Dec 2024) wants the model, a batch or serial,
   and the manufacturer's name and postal address *on the product or its
-  packaging*. A 10cm cube has room for a label; the device shows the same
+  packaging*. An 11cm cube has room for a label; the device shows the same
   thing on its own page so a user can read it without turning the thing over.
 - **The RED cybersecurity delegated act** (2022/30/EU, mandatory since Aug
   2025) wants a device identifiable and a way to report a problem with it.
